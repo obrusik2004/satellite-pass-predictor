@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-06T07:25:07Z",
+  "satellites": {
+    "25544": {
+      "fetched_at": "2026-12-06T07:25:07Z",
+      "name": "ISS (ZARYA)",
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?CATNR=25544&FORMAT=TLE",
+      "tle_epoch": "2026-12-05T21:47:05Z"
+    },
+    "35932": {
+      "fetched_at": "2026-12-06T07:25:07Z",
+      "name": "SWISSCUBE",
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?CATNR=35932&FORMAT=TLE",
+      "tle_epoch": "2026-12-05T17:50:18Z"
+    },
+    "35933": {
+      "fetched_at": "2026-12-06T07:25:07Z",
+      "name": "BEESAT-1",
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?CATNR=35933&FORMAT=TLE",
+      "tle_epoch": "2026-12-05T16:59:02Z"
+    },
+    "41457": {
+      "fetched_at": "2026-12-06T07:25:07Z",
+      "name": "MICROSCOPE",
+      "source_url": "https://celestrak.org/NORAD/elements/gp.php?CATNR=41457&FORMAT=TLE",
+      "tle_epoch": "2026-12-05T21:24:16Z"
+    }
+  }
+}
